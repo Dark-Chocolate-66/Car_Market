@@ -18,7 +18,7 @@ class DatabaseSeeder extends \Illuminate\Database\Seeder
 
         User::create([
             'name' => 'Seller User',
-            'email' => 'seller@example.com',
+            'email' => 'seller@new.com',
             'password' => Hash::make('password'),
             'role' => 'seller',
         ]);
